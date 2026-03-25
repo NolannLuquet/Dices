@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Lanceur de Dés 🎲</title>
+  <link rel="stylesheet" href="dices.css" />
+</head>
+<body>
+  <div class="dice-container">
+    <h1>Lanceur de Dés</h1>
+    
+    <label for="dice-count">Nombre de dés :</label>
+    <input type="number" id="diceCount" min="1" max="10" value="1" />
+
+    <div id="dice-display" class="emojis-display">🎲</div>
+    <div id="total-display" class="result-display"></div>
+
+    <button id="roll-btn">Lancer</button>
+  </div>
+
+  <script src="dices.js"></script>
+</body>
+</html>
